@@ -1,3 +1,5 @@
+[[https://github.com/kingsdigitallab/archetype-scriba/blob/master/scriba/doc/add-and-edit-a-document.webm|alt:octocat]]
+
 # How to add a new Document to the database?
 
 1. go to the admin interface to access the database table: https://scriba-stg.kdl.kcl.ac.uk/admin/
