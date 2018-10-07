@@ -1,4 +1,4 @@
-<video source="https://github.com/kingsdigitallab/archetype-scriba/raw/master/scriba/doc/add-and-edit-a-document.webm"></video>
+Video: https://youtu.be/l3eS4Gw7k_g
 
 # How to add a new Document to the database?
 
