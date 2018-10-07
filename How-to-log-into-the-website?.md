@@ -1,4 +1,4 @@
-Note that each editor in the SCRIBA team has TWO sets of username/password: one KDL LDAP username/password to allow you to see the website and one separate Archetype username/password to access the admin interface or edit the site content.
+Note that each editor in the SCRIBA team has **TWO sets of username/password**: one KDL LDAP username/password to allow you to see the website and one separate Archetype username/password to access the admin interface or edit the site content.
 
 Go to the following address: https://scriba-stg.kdl.kcl.ac.uk/digipal/search/facets/?jx=1&pgs=10&wr=0&result_type=texts&view=snippet
 
