@@ -21,3 +21,4 @@
 8. Paste your text with CTRL + SHIFT + V on Windows or Linux (or Command-Shift-Option-V on Mac)
 9. You can already mark up the person names: highlight a person name with your mouse, then open the 'Person' drop down in the panel toolbar, then click 'Name'
 
+All changes are automatically saved. However it is advised to click the 'Save' icon in the panel toolbar whenever you want to create a backup of your work.
