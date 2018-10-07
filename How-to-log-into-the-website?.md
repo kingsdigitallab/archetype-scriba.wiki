@@ -2,6 +2,8 @@ Go to the following address: https://scriba-stg.kdl.kcl.ac.uk/digipal/search/fac
 
 If you see the following pop up, enter your KDL LDAP username and password.
 
+[[https://github.com/kingsdigitallab/archetype-scriba/blob/master/scriba/doc/scriba-login-ldap.png|alt:octocat]]
+
 If you can see the search page you still need to log in as an editor in order to access the admin interface (https://scriba-stg.kdl.kcl.ac.uk/admin/) or view / edit the texts. 
 
 To log in as an editor, either:
