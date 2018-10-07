@@ -3,7 +3,7 @@
 1. go to the admin interface to access the database table: https://scriba-stg.kdl.kcl.ac.uk/admin/
 2. Under "Item", click the "Item Parts" table, an item part is like a physical document: https://scriba-stg.kdl.kcl.ac.uk/admin/digipal/itempart/. Now you should see a list of documents / item parts.
 3. To add a new document, click the "Add Item Part" button near the top right corner of the page. https://scriba-stg.kdl.kcl.ac.uk/admin/digipal/itempart/add/
-4. Fill in the form with the following mandatory fields: 
+4. Fill in the following mandatory fields in the form: 
 * Repository: e.g. "London, Britih Library" (please follow that format: "City Name, Archive Name")
 * Shelfmark: the shelfmark of the document
 * click "Save and continue editing"
